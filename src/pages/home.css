@@ -740,7 +740,7 @@ body{
 }
 
 .nav-center{
-    gap:4px;
+    display: none;
 }
 
 .nav-icon{
