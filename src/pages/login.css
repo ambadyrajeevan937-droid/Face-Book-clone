@@ -1,0 +1,542 @@
+* {
+  background: #fff; 
+  
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+
+
+.login-container {
+  display: flex;
+  min-height: 100vh;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* --- Left Section --- */
+.left {
+  flex: 1.2;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 40px 60px;
+}
+
+.left-content {
+  margin-bottom: 40px;
+}
+
+.logo {
+  font-size: 60px;
+  color: #1877f2;
+  margin-bottom: 20px;
+  margin-top: -40px;
+    margin-left: -175px;
+}
+
+.left h1 {
+    font-size: 60px;
+    font-weight: 700;
+    line-height: 1.1;
+    color: #1c1e21;
+        margin-left: -180px;
+    margin-top: 219px;
+
+}
+
+.left span {
+  color: #1877f2;
+}
+
+.images {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.fb-artwork {
+    width: 100%;
+    max-width: 650px;
+    height: auto;
+    object-fit: contain;
+    margin-left: 74px;
+    margin-top: -624px;
+}
+
+/* --- Divider --- */
+.divider {
+  width: 1px;
+  background: #dddfe2;
+  margin: 60px 0;
+}
+
+/* --- Right Section --- */
+.right {
+    margin-right: -160px;
+
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0px;
+}
+
+input,
+.login-btn,
+.create-btn{
+    width:135%;
+}
+
+.title {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.back-icon {
+  font-size: 20px;
+  color: #606770;
+  cursor: pointer;
+}
+
+.title h2 {
+  font-size: 17px;
+  font-weight: 600;
+  color: #1c1e21;
+}
+
+/* --- Form Elements --- */
+input {
+  width: 550px;
+  height: 55px;
+  border: 1px solid #dddfe2;
+  border-radius: 12px;
+  padding: 15px;
+  font-size: 16px;
+  margin-bottom: 15px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+input:focus {
+  border-color: #1877f2;
+  box-shadow: 0 0 0 2px #e7f3ff;
+}
+
+.password-box {
+  position: relative;
+}
+
+.show {
+  position: absolute;
+  right: 15px;
+  top: 18px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  color: #1877f2;
+  user-select: none;
+}
+
+.login-btn {
+  width: 550px;
+  height: 55px;
+  border: none;
+  border-radius: 30px;
+  background: #1877f2;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.2s;
+}
+
+.login-btn{
+    background:#1877f2 !important;
+    color:white !important;
+}
+
+.login-btn:hover {
+  background: #166fe5;
+}
+
+.forgot-link {
+  display: block;
+  text-align: center;
+  margin: 20px 0;
+  font-size: 15px;
+  text-decoration: none;
+  color: #1c1e21;
+  font-weight: 500;
+}
+
+.forgot-link:hover {
+  text-decoration: underline;
+}
+
+.create-btn {
+  width: 550px;
+  height: 55px;
+  background: white;
+  border: 1px solid #1877f2;
+  color: #1877f2;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.create-btn:hover {
+  background: #f0f8ff;
+}
+
+.meta {
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  font-size: 18px;
+  color: #1c1e21;
+  font-weight: 500;
+}
+
+
+
+
+/* --- Base Reset & Variable Setup --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+  background: #fff;
+  color: #1c1e21;
+}
+
+/* --- Layout Wrapper --- */
+.page-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.login-container {
+  display: flex;
+  flex: 1;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+/* --- Left Section (Brand & Artwork) --- */
+.left {
+  flex: 1.1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 20px 40px;
+}
+
+.left-content {
+  margin-bottom: 24px;
+}
+
+
+.left h1 {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.15;
+  color: #1c1e21;
+  letter-spacing: -1px;
+}
+
+.left span {
+  color: #1877f2;
+}
+
+.images {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  width: 100%;
+}
+
+.fb-artwork {
+  width: 100%;
+  max-width: 520px;
+  height: auto;
+  object-fit: contain;
+}
+
+/* --- Center Divider --- */
+.divider {
+  width: 1px;
+  background: #dddfe2;
+  align-self: stretch;
+  margin: 40px;
+}
+
+/* --- Right Section (Form Card) --- */
+.right {
+  flex: 0.9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+input,
+.login-btn,
+.create-btn{
+    width:135%;
+}
+.title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.back-icon {
+  font-size: 18px;
+  color: #606770;
+  cursor: pointer;
+}
+
+.title h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1c1e21;
+}
+
+/* --- Interactive Form Elements --- */
+input {
+  width: 550px;
+  height: 52px;
+  border: 1px solid #dddfe2;
+  border-radius: 12px;
+  padding: 14px 16px;
+  font-size: 16px;
+  margin-bottom: 14px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus {
+  border-color: #1877f2;
+  box-shadow: 0 0 0 2px #e7f3ff;
+}
+
+.password-box {
+  position: relative;
+}
+
+.show {
+  position: absolute;
+  right: 16px;
+  top: 16px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  color: #1877f2;
+  user-select: none;
+}
+
+/* --- Buttons & Links --- */
+
+
+.login-btn:hover {
+  background: #166fe5;
+}
+
+.forgot-link {
+  display: block;
+  text-align: center;
+  margin: 20px 0;
+  font-size: 14px;
+  text-decoration: none;
+  color: #000000;
+  padding-left: 18px;
+}
+
+.forgot-link:hover {
+  text-decoration: underline;
+}
+
+.create-btn {
+  width: 550px;
+  height: 48px;
+  background: white;
+  border: 1px solid #1877f2;
+  color: #1877f2;
+  border-radius: 24px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+      margin-top: 40px;
+}
+
+.create-btn:hover {
+  background: #f0f8ff;
+}
+
+.meta {
+  margin-top: 32px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  font-size: 15px;
+  color: #000000;
+  font-weight: 600;
+  padding-left: 150px;
+}
+
+/* --- Global Meta Footer --- */
+.login-footer {
+  background: #fff;
+  padding: 40px 20px 30px 20px;
+  color: #737373;
+  font-size: 12px;
+}
+
+.footer-content {
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.login-footer ul {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.login-footer li {
+  margin-right: 15px;
+  margin-bottom: 8px;
+  line-height: 1.6;
+}
+
+.login-footer a {
+  color: #8a8d91;
+  text-decoration: none;
+}
+
+.login-footer a:hover {
+  text-decoration: underline;
+}
+
+.languages-list {
+  color: #8a8d91;
+}
+
+.languages-list .active {
+  color: #737373;
+  font-weight: 600;
+}
+
+.lang-more-btn {
+  background: #f5f6f7;
+  border: 1px solid #ccd0d5;
+  padding: 0 10px;
+  color: #4b4f56;
+  cursor: pointer;
+  font-weight: bold;
+  border-radius: 2px;
+  height: 20px;
+}
+
+.footer-divider {
+  border: none;
+  border-top: 1px solid #dddfe2;
+  margin: 12px 0;
+}
+
+.links-list {
+  margin-top: 8px;
+}
+
+.copyright {
+  margin-top: 24px;
+  color: #737373;
+}
+
+/* --- Responsiveness (Tablets & Phones) --- */
+
+
+
+/* ==========================
+   Mobile Responsive
+========================== */
+@media (max-width: 900px) {
+
+  .login-container{
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+  }
+
+  /* Hide left section */
+  .left,
+  .divider{
+    display: none;
+  }
+
+  .right{
+    width: 100%;
+    margin: 0;
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .login-box{
+    width: 100%;
+    max-width: 320px;
+  }
+
+  input,
+  .login-btn,
+  .create-btn{
+    width: 100%;
+  }
+
+  .forgot-link{
+    padding-left: 0;
+    text-align: center;
+  }
+
+  .meta{
+    justify-content: center;
+    padding-left: 0;
+  }
+
+  .login-footer{
+    padding: 20px 10px;
+  }
+
+  .footer-content{
+    width: 100%;
+  }
+
+  .languages-list,
+  .links-list{
+    justify-content: center;
+  }
+}
