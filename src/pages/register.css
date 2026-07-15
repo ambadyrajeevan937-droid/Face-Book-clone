@@ -308,11 +308,13 @@ input:focus{
 .row{
     flex-direction:column;
     gap:12px;
+        height: 160px;
 }
 
 .row input,
 .row .select-box{
     width:100%;
+    
 }
 
 input,
